@@ -6,4 +6,4 @@ Morphological chart
 
 Function tree
 
-![image](https://github.com/user-attachments/assets/3b14f9ce-7fd0-42af-b760-8f07eef3e91f)
+![image](https://github.com/user-attachments/assets/c2e0bb3b-62a3-4c7c-b381-a61ea3b50f05)
