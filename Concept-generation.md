@@ -2,7 +2,7 @@
 
 Morphological chart
 
-![image](https://github.com/user-attachments/assets/b7a2629a-a747-4933-ba13-1417d58eb503)
+![image](https://github.com/user-attachments/assets/093da23a-4a61-4a35-891f-30fa8f5c3f96)
 
 Function tree
 
