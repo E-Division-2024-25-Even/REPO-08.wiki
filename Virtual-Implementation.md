@@ -1,8 +1,8 @@
 3 D  model 
 
-![image](https://github.com/user-attachments/assets/6eed5f1d-5794-4520-9ce4-17db7c614e50)
+![WhatsApp Image 2025-06-17 at 11 19 16_4cd34394](https://github.com/user-attachments/assets/05fe64ef-bf21-4df2-ab15-49b3c7eee8fb)
 
 
 Circuit diagram
 
-![image](https://github.com/user-attachments/assets/e9f2b466-b70d-4cba-9e97-02e46b6b9af3)
+![WhatsApp Image 2025-06-17 at 11 17 30_b1564a06](https://github.com/user-attachments/assets/5d4e6dd8-4e6b-49b7-8a1d-e6d59dbd01b4)
