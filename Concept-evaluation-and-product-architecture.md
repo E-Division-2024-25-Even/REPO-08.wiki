@@ -4,47 +4,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Team 8 Pugh Chart</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-    }
-    h2 {
-      color: red;
-    }
-    .section-title {
-      color: orange;
-      font-size: 18px;
-      font-weight: bold;
-      margin-top: 20px;
-    }
-    table {
-      border-collapse: collapse;
-      width: 100%;
-      margin-bottom: 30px;
-    }
-    th, td {
-      border: 1px solid #555;
-      padding: 8px;
-      text-align: center;
-    }
-    th {
-      background-color: #fdd835;
-    }
-    .highlight {
-      background-color: #fff2cc;
-    }
-    .score-plus {
-      background-color: #d9ead3;
-    }
-    .score-minus {
-      background-color: #d9ead3;
-    }
-    .total-row {
-      background-color: #f4cccc;
-      font-weight: bold;
-    }
-  </style>
+  
 </head>
 <body>
 
@@ -102,9 +62,18 @@
 </body>
 </html>
 `
+
+
+
+
 _****Product Architecture****_
 
 ![image](https://github.com/user-attachments/assets/d3550e8b-d3c9-40b7-8c3a-36d56c8298aa)
+
+
+
+
+
 
 _****Justification for the scores given****_
 
@@ -112,32 +81,7 @@ _****Justification for the scores given****_
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Task 3 - Justification for Scores</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-    }
-    h2 {
-      text-align: center;
-    }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 20px;
-    }
-    th, td {
-      border: 1px solid #333;
-      padding: 8px;
-      text-align: left;
-    }
-    th {
-      background-color: #ccc;
-    }
-    em {
-      font-style: italic;
-    }
-  </style>
-</head>
+  </head>
 <body>
 
 <h2>Task 3 : Justification for the scores given</h2>
