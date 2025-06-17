@@ -2,36 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Problem Definition</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 30px;
-      line-height: 1.6;
-      color: #1e1a55;
-    }
-    h1 {
-      text-align: center;
-      font-weight: bold;
-      text-decoration: underline;
-      color: #000033;
-    }
-    h2 {
-      color: #000066;
-      margin-top: 30px;
-    }
-    .version {
-      background-color: #f3f3ff;
-      border: 1px solid #9999ff;
-      border-radius: 8px;
-      padding: 15px;
-      margin-bottom: 25px;
-    }
-    .marker {
-      font-weight: bold;
-      font-size: 18px;
-    }
-  </style>
+  
 </head>
 <body>
 
