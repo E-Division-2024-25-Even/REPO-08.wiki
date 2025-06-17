@@ -3,29 +3,7 @@ Team 8
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Activity 1 - Function Perspectives</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-    }
-    table {
-      border-collapse: collapse;
-      width: 100%;
-      margin-top: 20px;
-    }
-    th, td {
-      border: 1px solid #999;
-      padding: 8px;
-      text-align: left;
-    }
-    th {
-      background-color: #f9caca;
-    }
-    .sub-header {
-      background-color: #f9e6a4;
-      font-weight: bold;
-    }
-  </style>
+  
 </head>
 <body>
 
@@ -87,9 +65,18 @@ Team 8
 </body>
 </html>
 `
+
+
+
+
 Morphological chart
 
 ![image](https://github.com/user-attachments/assets/093da23a-4a61-4a35-891f-30fa8f5c3f96)
+
+
+
+
+
 
 Function tree
 
