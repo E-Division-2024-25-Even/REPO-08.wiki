@@ -1,121 +1,54 @@
-****_____**Concept evaluation**_____****
+# **Concept Evaluation**
 
-`<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  
-</head>
-<body>
+## Task 1 - Assign weights to the objectives
 
-  <h2>TEAM Number - 8</h2>
+| Objectives             | Weights |
+|------------------------|---------|
+| Processing the data    | 8       |
+| Ease of use            | 7       |
+| Energy efficiency      | 5       |
+| Use of standard parts  | 6       |
+| Affordability          | 6       |
 
-  <div class="section-title">Task 1 - Assign weights to the objectives</div>
-  <table>
-    <tr>
-      <th>Objectives</th>
-      <th>Weights</th>
-    </tr>
-    <tr><td>Processing the data</td><td>8</td></tr>
-    <tr><td>Ease of use</td><td>7</td></tr>
-    <tr><td>Energy efficiency</td><td>5</td></tr>
-    <tr><td>Use of standard parts</td><td>6</td></tr>
-    <tr><td>Affordability</td><td>6</td></tr>
-  </table>
+---
 
-  <div class="section-title">Task 2 : Write Pugh chart for the 4 alternative designs shown in figures</div>
-  <table>
-    <tr>
-      <th>Design Objectives</th>
-      <th>Weights</th>
-      <th>Design 1</th>
-      <th>Design 2</th>
-      <th>Design 3</th>
-      <th>Design 4</th>
-    </tr>
-    <tr class="highlight">
-      <td>Processing Speed</td><td>8</td><td>Datum</td><td>+</td><td>++</td><td></td>
-    </tr>
-    <tr class="highlight">
-      <td>Ease of use</td><td>7</td><td>Datum</td><td>+</td><td></td><td></td>
-    </tr>
-    <tr class="highlight">
-      <td>Energy Efficiency</td><td>5</td><td>Datum</td><td>-</td><td></td><td></td>
-    </tr>
-    <tr class="highlight">
-      <td>Use of standard parts</td><td>6</td><td>Datum</td><td></td><td>++</td><td></td>
-    </tr>
-    <tr class="highlight">
-      <td>Affordability</td><td>6</td><td>Datum</td><td>-</td><td>+</td><td></td>
-    </tr>
-    <tr class="score-plus">
-      <td colspan="2">Score (+)</td><td>0</td><td>20</td><td>32</td><td></td>
-    </tr>
-    <tr class="score-minus">
-      <td colspan="2">Score (-)</td><td>0</td><td>11</td><td>5</td><td></td>
-    </tr>
-    <tr class="total-row">
-      <td colspan="2">Total</td><td>0</td><td>9</td><td>27</td><td></td>
-    </tr>
-  </table>
+## Task 2 - Pugh Chart for the 4 Alternative Designs
 
-</body>
-</html>
-`
+| Design Objectives        | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
+|--------------------------|---------|----------|----------|----------|----------|
+| Processing Speed         | 8       | Datum    | +        | ++       |          |
+| Ease of use              | 7       | Datum    | +        |          |          |
+| Energy Efficiency        | 5       | Datum    | -        |          |          |
+| Use of standard parts    | 6       | Datum    |          | ++       |          |
+| Affordability            | 6       | Datum    | -        | +        |          |
+| **Score (+)**            |         | 0        | 20       | 32       |          |
+| **Score (-)**            |         | 0        | 11       | 5        |          |
+| **Total**                |         | 0        | 9        | 27       |          |
 
+---
 
+## Task 3 - Justification for the Scores Given
 
+| Design No. | Objective             | Score Allocated | Justification for the *Score*                                          |
+|------------|------------------------|------------------|-------------------------------------------------------------------------|
+| 1          | Processing Speed       | 0                | Datum                                                                   |
+|            | Ease of Use            | 0                | Datum                                                                   |
+|            | Energy Efficiency      | 0                | Datum                                                                   |
+|            | Use of Standard Parts  | 0                | Datum                                                                   |
+|            | Affordability          | 0                | Datum                                                                   |
+| 2          | Processing Speed       | 9                | Slower (takes more time to reach target position due to mechanical lag)|
+|            | Ease of Use            | 7                | Intuitive controls make it easy to operate.                            |
+|            | Energy Efficiency      | -5               | Low – mechanical losses due to gears; no optimized power usage          |
+|            | Use of Standard Parts  | 6                | Mostly uses standardised, easy-to-replace parts.                        |
+|            | Affordability          | -6               | Extra components increase production costs.                             |
+| 3          | Processing Speed       | 18               | Fast – immediate response due to built-in control circuit               |
+|            | Ease of Use            | 7                | Enhanced control interface, making it more intuitive to operate.        |
+|            | Energy Efficiency      | -5               | High – optimized power usage with internal control circuit              |
+|            | Use of Standard Parts  | 12               | Uses highly standardized components, improving repairability.           |
+|            | Affordability          | 6                | Optimized material costs without compromising quality.                  |
 
-_****Product Architecture****_
+---
 
-![image](https://github.com/user-attachments/assets/d3550e8b-d3c9-40b7-8c3a-36d56c8298aa)
+## Product Architecture
 
-
-
-
-
-
-_****Justification for the scores given****_
-
-`<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  </head>
-<body>
-
-<h2>Task 3 : Justification for the scores given</h2>
-
-<table>
-  <tr>
-    <th>Design No.</th>
-    <th>Objective</th>
-    <th>Score Allocated</th>
-    <th>Justification for the <em>Score</em></th>
-  </tr>
-
-  <!-- Design 1 -->
-  <tr><td rowspan="5">1</td><td>Processing Speed</td><td>0</td><td>Datum</td></tr>
-  <tr><td>Ease of Use</td><td>0</td><td>Datum</td></tr>
-  <tr><td>Energy Efficiency</td><td>0</td><td>Datum</td></tr>
-  <tr><td>Use of Standard Parts</td><td>0</td><td>Datum</td></tr>
-  <tr><td>Affordability</td><td>0</td><td>Datum</td></tr>
-
-  <!-- Design 2 -->
-  <tr><td rowspan="5">2</td><td>Processing Speed</td><td>9</td><td>Slower (takes more time to reach target position due to mechanical lag)</td></tr>
-  <tr><td>Ease of Use</td><td>7</td><td>Intuitive controls make it easy to operate.</td></tr>
-  <tr><td>Energy Efficiency</td><td>-5</td><td>Low – mechanical losses due to gears; no optimized power usage</td></tr>
-  <tr><td>Use of Standard Parts</td><td>6</td><td>Mostly uses standardised, easy-to-replace parts.</td></tr>
-  <tr><td>Affordability</td><td>-6</td><td>Extra components increase production costs.</td></tr>
-
-  <!-- Design 3 -->
-  <tr><td rowspan="5">3</td><td>Processing Speed</td><td>18</td><td>Fast – immediate response due to built-in control circuit</td></tr>
-  <tr><td>Ease of Use</td><td>7</td><td>Enhanced control interface, making it more intuitive to operate.</td></tr>
-  <tr><td>Energy Efficiency</td><td>-5</td><td>High – optimized power usage with internal control circuit</td></tr>
-  <tr><td>Use of Standard Parts</td><td>12</td><td>Uses highly standardized components, improving repairability.</td></tr>
-  <tr><td>Affordability</td><td>6</td><td>Optimized material costs without compromising quality.</td></tr>
-</table>
-
-</body>
-</html>
-`
+![Product Architecture](https://github.com/user-attachments/assets/d3550e8b-d3c9-40b7-8c3a-36d56c8298aa)
