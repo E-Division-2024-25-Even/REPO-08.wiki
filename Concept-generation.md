@@ -1,83 +1,27 @@
-Team 8 
-`<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  
-</head>
-<body>
+# Team 8
 
-<h2>Activity 1</h2>
+## Activity 1 – User and Designer Functions
 
-<table>
-  <tr>
-    <th>TEAM5</th>
-    <th>Functions from User Perspective</th>
-    <th>Functions from Designer Perspective</th>
-  </tr>
-  <tr class="sub-header">
-    <td>1</td>
-    <td>Smooth ride</td>
-    <td>Detect road shocks and uneven surface</td>
-  </tr>
-  <tr class="sub-header">
-    <td>2</td>
-    <td>Easy control</td>
-    <td>Process data and adjust suspension</td>
-  </tr>
-  <tr class="sub-header">
-    <td>3</td>
-    <td>Comfortable and stable movement over obstacles</td>
-    <td>Control and adjust suspension system</td>
-  </tr>
-  <tr class="sub-header">
-    <td>4</td>
-    <td>Manual Control Switch</td>
-    <td>Data Processing Unit</td>
-  </tr>
-  <tr class="sub-header">
-    <td>5</td>
-    <td>Safety Assurance</td>
-    <td>User control option</td>
-  </tr>
-  <tr class="sub-header">
-    <td>6</td>
-    <td>Minimal Maintenance</td>
-    <td>Power Management</td>
-  </tr>
-  <tr class="sub-header">
-    <td>7</td>
-    <td>Quiet Operation</td>
-    <td>Actuation Mechanism</td>
-  </tr>
-  <tr class="sub-header">
-    <td>8</td>
-    <td>Portability</td>
-    <td>Shock Absorption Design</td>
-  </tr>
-  <tr class="sub-header">
-    <td>9</td>
-    <td></td>
-    <td></td>
-  </tr>
-</table>
+| TEAM5 | Functions from User Perspective                        | Functions from Designer Perspective            |
+|-------|--------------------------------------------------------|-----------------------------------------------|
+| 1     | Smooth ride                                            | Detect road shocks and uneven surface         |
+| 2     | Easy control                                           | Process data and adjust suspension            |
+| 3     | Comfortable and stable movement over obstacles         | Control and adjust suspension system          |
+| 4     | Manual Control Switch                                  | Data Processing Unit                          |
+| 5     | Safety Assurance                                       | User control option                           |
+| 6     | Minimal Maintenance                                    | Power Management                              |
+| 7     | Quiet Operation                                        | Actuation Mechanism                           |
+| 8     | Portability                                            | Shock Absorption Design                       |
+| 9     |                                                        |                                               |
 
-</body>
-</html>
-`
+---
 
+## Morphological Chart
 
+![Morphological Chart](https://github.com/user-attachments/assets/093da23a-4a61-4a35-891f-30fa8f5c3f96)
 
+---
 
-Morphological chart
+## Function Tree
 
-![image](https://github.com/user-attachments/assets/093da23a-4a61-4a35-891f-30fa8f5c3f96)
-
-
-
-
-
-
-Function tree
-
-![image](https://github.com/user-attachments/assets/ebb8be1b-a447-4e84-808d-c612f98cd4d7)
+![Function Tree](https://github.com/user-attachments/assets/ebb8be1b-a447-4e84-808d-c612f98cd4d7)
