@@ -1,7 +1,107 @@
 Concept evaluation
 
-![image](https://github.com/user-attachments/assets/1ca07ef4-78f5-456b-aba0-2983f28ac62c)
+`<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Team 8 Pugh Chart</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    h2 {
+      color: red;
+    }
+    .section-title {
+      color: orange;
+      font-size: 18px;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-bottom: 30px;
+    }
+    th, td {
+      border: 1px solid #555;
+      padding: 8px;
+      text-align: center;
+    }
+    th {
+      background-color: #fdd835;
+    }
+    .highlight {
+      background-color: #fff2cc;
+    }
+    .score-plus {
+      background-color: #d9ead3;
+    }
+    .score-minus {
+      background-color: #d9ead3;
+    }
+    .total-row {
+      background-color: #f4cccc;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
 
+  <h2>TEAM Number - 8</h2>
+
+  <div class="section-title">Task 1 - Assign weights to the objectives</div>
+  <table>
+    <tr>
+      <th>Objectives</th>
+      <th>Weights</th>
+    </tr>
+    <tr><td>Processing the data</td><td>8</td></tr>
+    <tr><td>Ease of use</td><td>7</td></tr>
+    <tr><td>Energy efficiency</td><td>5</td></tr>
+    <tr><td>Use of standard parts</td><td>6</td></tr>
+    <tr><td>Affordability</td><td>6</td></tr>
+  </table>
+
+  <div class="section-title">Task 2 : Write Pugh chart for the 4 alternative designs shown in figures</div>
+  <table>
+    <tr>
+      <th>Design Objectives</th>
+      <th>Weights</th>
+      <th>Design 1</th>
+      <th>Design 2</th>
+      <th>Design 3</th>
+      <th>Design 4</th>
+    </tr>
+    <tr class="highlight">
+      <td>Processing Speed</td><td>8</td><td>Datum</td><td>+</td><td>++</td><td></td>
+    </tr>
+    <tr class="highlight">
+      <td>Ease of use</td><td>7</td><td>Datum</td><td>+</td><td></td><td></td>
+    </tr>
+    <tr class="highlight">
+      <td>Energy Efficiency</td><td>5</td><td>Datum</td><td>-</td><td></td><td></td>
+    </tr>
+    <tr class="highlight">
+      <td>Use of standard parts</td><td>6</td><td>Datum</td><td></td><td>++</td><td></td>
+    </tr>
+    <tr class="highlight">
+      <td>Affordability</td><td>6</td><td>Datum</td><td>-</td><td>+</td><td></td>
+    </tr>
+    <tr class="score-plus">
+      <td colspan="2">Score (+)</td><td>0</td><td>20</td><td>32</td><td></td>
+    </tr>
+    <tr class="score-minus">
+      <td colspan="2">Score (-)</td><td>0</td><td>11</td><td>5</td><td></td>
+    </tr>
+    <tr class="total-row">
+      <td colspan="2">Total</td><td>0</td><td>9</td><td>27</td><td></td>
+    </tr>
+  </table>
+
+</body>
+</html>
+`
 Product architecture
 
 ![image](https://github.com/user-attachments/assets/d3550e8b-d3c9-40b7-8c3a-36d56c8298aa)
